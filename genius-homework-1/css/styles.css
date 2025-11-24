@@ -1,0 +1,180 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("/font/Roboto_Condensed-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("/font/Roboto_Condensed-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("/font/Roboto_Condensed-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Play";
+  src: url("/font/Play-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+:root {
+  --primary-color-blue: #2b7fff;
+  --primary-color-dark: #011c44;
+  --primary-color-light: #ffffff;
+  --secondary-color-gray: #747272;
+}
+
+/*base styles*/
+
+body {
+  font-family: "Roboto";
+  color: #011c44;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+
+ul {
+  list-style-type: none;
+}
+
+h3 {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+footer {
+  background-color:#011c44;
+  
+}
+
+
+/*link styles*/
+
+.link {
+  color: var(--primary-color-dark);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--primary-color-blue);
+  font-weight: bold;
+}
+
+/*header styles*/
+
+.logo {
+  font-family: "Play";
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--primary-color-blue);
+}
+
+
+
+.hero-title {
+  font-family: "Play";
+  font-size: 140px;
+  font-weight: 700;
+  color: var(--primary-color-blue);
+  
+}
+
+/*button styles*/
+.button{
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary-color-light);
+  background-color: var(--primary-color-blue);
+  border: none;
+
+}
+
+.text-under-button {
+  font-size: 12px;
+  
+}
+
+.text-under-button, .form {
+  color: var(--secondary-color-gray);
+}
+
+/*titles styles*/
+.titles {
+  font-family: "Play";
+  font-size: 64px;
+  font-weight: 700;
+  
+}
+
+.titles span {
+  color: var(--primary-color-blue);
+}
+
+/*section about us styles*/
+.about-us {
+  font-size: 22px;
+}
+.about-us span {
+  font-weight: 600;
+}
+
+/*section why us styles*/
+
+/*section procedures styles*/
+.procedures-text {
+  font-size: 22px;
+  color: var(--primary-color-light);
+  background-color: var(--primary-color-dark); /*remote this line after adding image*/
+}
+
+/*section finde us styles*/
+.title-form {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--primary-color-light);
+  background-color: var(--primary-color-dark);/*remote this line after adding image*/
+}
+
+.title-form span {
+  color: var(--primary-color-blue);
+}
+
+/*footer styles*/
+.logo-footer {
+  font-family: "Play";
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--primary-color-blue);
+  text-decoration: none;
+}
+
+.link-footer {
+  color: var(--primary-color-light);
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.icon-footer {
+  color: var(--primary-color-light);
+}
+
+.politcs {
+  color: var(--primary-color-light);
+  font-size: 16px;
+}
+
+.data-safe {
+  color: var(--secondary-color-gray);
+  font-size: 13px;
+}
